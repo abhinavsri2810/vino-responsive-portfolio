@@ -1,0 +1,8 @@
+# VS Code settings
+.vscode/
+
+# Node packages (if used)
+node_modules/
+
+# OS files
+.DS_Store
